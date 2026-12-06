@@ -135,6 +135,9 @@ ipch/
 # Visual Studio Trace Files
 *.e2e
 
+# Our Selenium project ends in ".E2E", which the "*.e2e" rule above would otherwise ignore
+!backend/SchoolPortal.E2E/
+
 # TFS 2012 Local Workspace
 $tf/
 
