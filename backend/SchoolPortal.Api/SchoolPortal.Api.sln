@@ -7,6 +7,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SchoolPortal.Api", "SchoolP
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SchoolPortal.Tests", "..\SchoolPortal.Tests\SchoolPortal.Tests.csproj", "{B7DE7D48-5D17-4600-9F9B-9F982068646C}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SchoolPortal.E2E", "..\SchoolPortal.E2E\SchoolPortal.E2E.csproj", "{9F9D5923-9DEB-4794-B387-80B86ED049B9}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -21,6 +23,10 @@ Global
 		{B7DE7D48-5D17-4600-9F9B-9F982068646C}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{B7DE7D48-5D17-4600-9F9B-9F982068646C}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{B7DE7D48-5D17-4600-9F9B-9F982068646C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9F9D5923-9DEB-4794-B387-80B86ED049B9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9F9D5923-9DEB-4794-B387-80B86ED049B9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9F9D5923-9DEB-4794-B387-80B86ED049B9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9F9D5923-9DEB-4794-B387-80B86ED049B9}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
